@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ジャパンプラニング｜お祭り・初詣・イベント出店</title>
+<meta name="description" content="ジャパンプラニング。初詣から地域のお祭り、企業イベントまで。「こんなお店を呼びたい」をジャパンプラニングへ。出店・フランチャイズ加盟のご相談も承ります。">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif; color:#2b2118; background:#fdf9f3; line-height:1.8; }
+  img { max-width:100%; display:block; }
+  .wrap { max-width:960px; margin:0 auto; padding:0 16px; }
+  header { background:#7a1f1f; color:#fff; padding:14px 0; }
+  header .wrap { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; }
+  header .name { font-size:19px; font-weight:bold; letter-spacing:.08em; }
+  header .tel a { color:#ffd98a; text-decoration:none; font-weight:bold; }
+  .hero { position:relative; }
+  .hero img { width:100%; height:54vh; min-height:330px; object-fit:cover; }
+  .hero .catch { position:absolute; inset:0; background:rgba(30,10,5,.5); color:#fff; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:20px; }
+  .hero .catch .sub { font-size:14px; letter-spacing:.3em; margin-bottom:10px; }
+  .hero .catch h1 { font-size:clamp(26px,6vw,44px); line-height:1.4; margin-bottom:12px; }
+  .hero .catch p { font-size:clamp(14px,2.6vw,17px); }
+  .hero .tags { margin-top:14px; font-size:13px; letter-spacing:.12em; border:1px solid #fff; padding:4px 14px; border-radius:999px; }
+  section { padding:44px 0 8px; }
+  h2 { font-size:24px; margin-bottom:6px; }
+  .sec-label { color:#b3541e; font-size:12px; letter-spacing:.3em; font-weight:bold; }
+  .lead { color:#5a4a3a; margin-bottom:20px; }
+  .movie { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:16px; }
+  .movie iframe { width:100%; aspect-ratio:16/9; border:0; border-radius:10px; }
+  .movie .cap { font-size:13px; color:#5a4a3a; margin-top:4px; }
+  .notice { background:#fff; border:2px solid #b3541e; border-radius:10px; padding:18px; }
+  .notice .stop { color:#a41f1f; font-weight:bold; font-size:18px; }
+  table.info { width:100%; border-collapse:collapse; margin-top:10px; }
+  table.info th, table.info td { border:1px solid #e3d5c2; padding:8px 10px; font-size:14px; text-align:left; }
+  table.info th { background:#f7ecdc; width:110px; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; }
+  .card { background:#fff; border:1px solid #eadfcd; border-radius:10px; overflow:hidden; }
+  .card img { width:100%; height:200px; object-fit:cover; }
+  .card .body { padding:14px 16px 18px; }
+  .card h3 { font-size:18px; margin-bottom:4px; }
+  .card .kind { color:#b3541e; font-size:12px; font-weight:bold; letter-spacing:.08em; }
+  .card p { font-size:14px; color:#4a3d2f; }
+  .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:10px; }
+  .gallery img { width:100%; height:180px; object-fit:cover; border-radius:8px; }
+  .gallery.tall img { height:220px; }
+  video { width:100%; border-radius:10px; }
+  .fc { background:#fff7ea; border:1px solid #ecd9b8; border-radius:10px; padding:20px; }
+  .fc .points { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; margin:14px 0; }
+  .fc .point { background:#fff; border-radius:8px; padding:12px 14px; font-size:14px; }
+  .fc .point strong { display:block; color:#b3541e; margin-bottom:4px; }
+  .partners { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; }
+  .partners .item { background:#fff; border-left:4px solid #b3541e; padding:16px; border-radius:6px; }
+  .steps { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; }
+  .steps .step { background:#fff; border:1px solid #eadfcd; border-radius:10px; padding:16px; }
+  .vol { background:#fff; border:1px solid #eadfcd; border-radius:10px; padding:18px; margin-bottom:14px; }
+  .vol h3 { margin-bottom:6px; }
+  .kb-link { text-align:center; background:#1a1a1a; color:#fff; border-radius:10px; padding:22px 16px; }
+  .kb-link a { color:#f0c987; font-weight:bold; font-size:19px; }
+  .kb-link img { width:170px; margin:12px auto 0; border-radius:8px; }
+  .contact { text-align:center; padding:40px 0 56px; }
+  .contact .big { font-size:clamp(22px,5vw,32px); font-weight:bold; margin-bottom:10px; }
+  .contact a.telnum { font-size:26px; color:#b3541e; font-weight:bold; text-decoration:none; }
+  .btn { display:inline-block; margin-top:12px; background:#b3541e; color:#fff; padding:10px 26px; border-radius:999px; text-decoration:none; font-weight:bold; }
+  footer { background:#7a1f1f; color:#f3d9c8; text-align:center; padding:22px 10px; font-size:13px; }
+  .note { font-size:12px; color:#8a7a68; margin-top:8px; }
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"ジャパンプラニング","telephone":"080-6969-1973","email":"kbkikaku530@gmail.com"}
+</script>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="name">ジャパンプラニング</div>
+    <div class="tel">TEL <a href="tel:08069691973">080-6969-1973</a>（担当：ヒガシ）</div>
+  </div>
+</header>
+
+<div class="hero">
+  <img src="event-1.jpg" alt="串焼きが並ぶ露店とお祭りを楽しむ来場者">
+  <div class="catch">
+    <div class="sub">祭りをつくる。にぎわいをつなぐ。</div>
+    <h1>この街の、<br>楽しみになる屋台を。</h1>
+    <p>初詣から地域のお祭り、企業イベントまで。<br>「こんなお店を呼びたい」を、ジャパンプラニングへ。</p>
+    <div class="tags">初詣・お正月 ／ 地域のお祭り ／ 自治会の祭り ／ 企業イベント</div>
+  </div>
+</div>
+
+<div class="wrap">
+
+<section>
+  <div class="sec-label">MUSIC</div>
+  <h2>ページの音楽</h2>
+  <div class="movie">
+    <div><iframe src="https://www.youtube.com/embed/LgTuNPFFMCY?playsinline=1&rel=0" title="SEKAI NO OWARI「Stella」" allowfullscreen loading="lazy"></iframe><div class="cap">SEKAI NO OWARI「Stella」再生ボタンを押してお聴きください。</div></div>
+    <div><iframe src="https://www.youtube.com/embed/fs3Um9ddrKM?playsinline=1&rel=0" title="シロハル「小さな幸せ」" allowfullscreen loading="lazy"></iframe><div class="cap">シロハル「小さな幸せ」</div></div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-label">STALL RECRUITMENT</div>
+  <h2>出店募集</h2>
+  <div class="notice">
+    <h3>御穂神社 初詣出店者様募集（年末年始・初詣）</h3>
+    <p class="stop">出店者様の募集は一時停止中です</p>
+    <p>現在、新規のお申し込み受付を一時停止しております。</p>
+    <table class="info">
+      <tr><th>出店期間</th><td>2026年12月31日〜2027年1月3日</td></tr>
+      <tr><th>前後期間</th><td>2026年12月29日〜12月30日、2027年1月4日〜1月5日</td></tr>
+      <tr><th>募集状況</th><td>募集一時停止中</td></tr>
+    </table>
+    <p style="margin-top:12px;"><img src="miho-shrine-recruitment.png" alt="御穂神社 初詣出店募集の案内画像" style="max-width:420px;border-radius:8px;"></p>
+    <p style="margin-top:10px;">募集状況についてのお問い合わせは、担当ヒガシまでお願いいたします。<br>電話：<a href="tel:08069691973">080-6969-1973</a>（担当：ヒガシ）</p>
+  </div>
+</section>
+
+<section>
+  <div class="sec-label">STALL CALENDAR</div>
+  <h2>出店カレンダー</h2>
+  <p class="lead">出店予定は随時更新しています。会場・時間の確認は、お電話またはメールでお問い合わせください。</p>
+</section>
+
+<section>
+  <div class="sec-label">EVENT &amp; FESTIVAL</div>
+  <h2>催しに合わせて、出店をご相談いただけます。</h2>
+  <p class="lead">会場の広さや来場者、季節に合わせて。まずは開催内容をお聞かせください。</p>
+  <div class="sec-label">OUR FOOD STALLS</div>
+  <h2>こんなお店、呼びたい。</h2>
+  <p class="lead">お祭りらしい定番から、お肉を楽しむ屋台まで。自社店舗と、出店をご相談いただけるお店をご紹介します。</p>
+  <div class="cards">
+    <div class="card"><img src="event-3.jpg" alt="串焼きとジャンボフランクが並ぶ露店"><div class="body"><div class="kind">自社店舗｜お肉を楽しむ屋台</div><h3>串焼き・牛たん・フランク</h3><p>焼きたてを楽しむ串焼きや、食べごたえのあるフランク。お祭りの一皿に。</p></div></div>
+    <div class="card"><img src="event-4.jpg" alt="いか焼き、和牛串、じゃがバターなどの屋台"><div class="body"><div class="kind">自社店舗｜お祭りの定番</div><h3>いか焼き・じゃがバター</h3><p>屋台ならではのおいしさで、会場を巡る時間も楽しく。</p></div></div>
+    <div class="card"><img src="event-6.jpg" alt="チョコバナナやポテトの看板と来場者の集まる露店"><div class="body"><div class="kind">自社店舗｜みんなで楽しむメニュー</div><h3>ポテト・チョコバナナ</h3><p>お子さまにも親しまれる軽食や甘いもの。イベントの楽しみを広げます。</p></div></div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-label">店舗紹介｜和菓子・団子</div>
+  <h2>和菓子・団子</h2>
+  <p class="lead">お祭りやイベントに、彩り豊かな和菓子の売り場を。柑橘系の餡をはじめ、さまざまな餡の団子やおはぎ、大福など、選ぶ楽しさが広がります。食べ歩きにも、ご家族へのお土産にもおすすめです。</p>
+  <div class="gallery">
+    <img src="wagashi-shop-1.jpg" alt="多彩な団子と和菓子が並ぶ屋台の売り場全景">
+    <img src="wagashi-shop-2.jpg" alt="みたらしやよもぎあんなど色とりどりの団子">
+    <img src="wagashi-shop-3.jpg" alt="こしあん団子、おはぎ、大福が並ぶ和菓子の売り場">
+  </div>
+</section>
+
+<section>
+  <div class="sec-label">店舗紹介</div>
+  <h2>マチルダバーグ</h2>
+  <div class="gallery">
+    <img src="matilda-1.jpg" alt="マチルダバーグの店舗・出店風景 1">
+    <img src="matilda-2.jpg" alt="マチルダバーグの店舗・出店風景 2">
+    <img src="matilda-3.jpg" alt="マチルダバーグの料理写真 1">
+    <img src="matilda-4.jpg" alt="マチルダバーグの料理写真 2">
+    <img src="matilda-5.jpg" alt="マチルダバーグの料理写真 3">
+    <img src="matilda-6.jpg" alt="マチルダバーグの料理写真 4">
+  </div>
+</section>
+
+<section>
+  <div class="sec-label">店舗紹介</div>
+  <h2>屋号：よろず屋</h2>
+  <div class="gallery tall">
+    <img src="yorozuya-1.jpg" alt="よろず屋の出店風景：串焼きとフルーツ飴の看板が並ぶ屋台">
+    <img src="yorozuya-2.jpg" alt="よろず屋の出店風景：青空の下の串焼きとフルーツ飴の屋台">
+  </div>
+  <p class="note">掲載写真は店舗・料理の紹介です。写真内の価格・メニューは撮影当時のものです。現在の取扱い、出店可否、料金はお問い合わせください。</p>
+</section>
+
+<section>
+  <div class="sec-label">SCENES OF OUR STALLS</div>
+  <h2>昼のにぎわいも、夜祭りの熱気も。</h2>
+  <p class="lead">屋台の看板、焼きたての香り、お店を選ぶ楽しさ。食を通じて、人が集まる時間をつくります。出店場所や日程、希望するお店をお聞かせください。開催条件を確認しながら、具体的な内容をご相談します。</p>
+  <div class="gallery tall">
+    <img src="event-2.jpg" alt="焼きたての串が並ぶ屋台のカウンター">
+    <img src="event-5.jpg" alt="昼間のイベントで露店に集まる来場者">
+  </div>
+</section>
+
+<section>
+  <div class="sec-label">OUR FOOD STALLS</div>
+  <h2>鶏頂天 唐揚げ</h2>
+  <p class="lead">行列ができる出店の様子。お客様でにぎわう鶏頂天の出店風景をご紹介します。</p>
+  <div class="gallery">
+    <img src="chouten-karaage-1.jpg" alt="鶏頂天 唐揚げの屋台に並ぶお客様">
+    <img src="chouten-karaage-2.jpg" alt="鶏頂天 唐揚げの屋台に並ぶお客様">
+    <img src="chouten-karaage-3.jpg" alt="鶏頂天 唐揚げの屋台に並ぶお客様">
+    <img src="chouten-karaage-4.jpg" alt="鶏頂天 唐揚げの屋台に並ぶお客様">
+    <img src="chouten-karaage-5.jpg" alt="鶏頂天 唐揚げの店頭に並ぶ料理と出店の様子">
+    <img src="chouten-karaage-6.jpg" alt="鶏頂天 唐揚げの店頭に並ぶ料理と出店の様子">
+  </div>
+</section>
+
+<section>
+  <div class="sec-label">FESTIVAL REPORT</div>
+  <h2>小田原ちょうちん祭りの様子</h2>
+  <p class="lead">神奈川県小田原市。チョコバナナ・じゃがバターの出店風景。</p>
+  <img src="odawara-lantern-festival.jpg" alt="小田原ちょうちん祭りで、チョコバナナや北海道産じゃがバターの屋台に集まる来場者" style="border-radius:10px;">
+</section>
+
+<section>
+  <div class="sec-label">FESTIVAL REPORT</div>
+  <h2>登呂祭り 出店の様子</h2>
+  <p class="lead">静岡市駿河区。写真と動画で、出店の様子をご紹介します。</p>
+</section>
+
+<section>
+  <div class="sec-label">FESTIVAL GALLERY</div>
+  <h2>谷田秋まつり 会場の様子（谷田自治会）</h2>
+  <div class="gallery">
+    <img src="yada-festival-1.jpg" alt="谷田秋まつり：屋台に並ぶ来場者">
+    <img src="yada-festival-2.jpg" alt="谷田秋まつり：子どもたちが楽しむ輪投げ">
+    <img src="yada-festival-3.jpg" alt="谷田秋まつり：にぎわうスーパーボールすくい">
+    <img src="yada-festival-4.jpg" alt="谷田秋まつり：やぐらを囲む会場の様子">
+    <img src="yada-festival-5.jpg" alt="谷田秋まつり：やぐらでの太鼓演奏">
+    <img src="yada-festival-6.jpg" alt="谷田秋まつり：露店や遊びの出店が並ぶ会場">
+    <img src="yada-festival-7.jpg" alt="谷田秋まつり：屋台に集まる来場者">
+    <img src="yada-festival-8.jpg" alt="谷田秋まつり：会場での演奏">
+  </div>
+</section>
+
+<section>
+  <div class="sec-label">WAGASHI &amp; DANGO FRANCHISE</div>
+  <h2>和菓子・団子 フランチャイズ加盟店募集</h2>
+  <p class="lead">彩り豊かな餡で、選ぶ楽しさを。お祭り・イベントに、新しい売り場の魅力を。</p>
+  <div class="fc">
+    <img src="dango-2.jpg" alt="多彩な餡の団子と和菓子が並ぶイベントの売り場" style="border-radius:8px;margin-bottom:14px;">
+    <h3>色とりどりの餡が、お客様の「もう一本」を誘う。</h3>
+    <p>柑橘の爽やかさから、定番の味わいまで。多彩な団子で、売上アップを目指しませんか。温州みかんや柑橘系の餡をはじめ、こしあん・よもぎあん・ずんだ・きなこなど、選ぶ楽しさが広がるラインナップ。色鮮やかな団子と和菓子が目を引き、食べ歩きにも、ご家族へのお土産にも提案できる売り場づくりへ。</p>
+    <div class="points">
+      <div class="point"><strong>彩りで目を引く</strong>色とりどりの餡を並べて、思わず足を止めたくなる華やかな売り場に。</div>
+      <div class="point"><strong>食べ比べ・まとめ買い</strong>「違う味も食べたい」「家族にも買って帰りたい」。多彩な味で複数購入のきっかけを。</div>
+      <div class="point"><strong>イベントの新しい一品に</strong>お祭りや催事の甘味メニューとして、幅広いお客様に楽しんでいただける商品展開を。</div>
+    </div>
+    <p>和菓子・団子の販売に興味のある方、新しい商材をお探しの出店者様へ。希望する出店地域や販売スタイルをお聞かせください。取扱商品・加盟条件など、詳しくはお問い合わせください。</p>
+    <p style="margin-top:8px;">ジャパンプラニング｜<a href="tel:08069691973">080-6969-1973</a> 担当：ヒガシ</p>
+    <div class="gallery" style="margin-top:14px;">
+      <img src="dango-5.jpg" alt="温州みかんなど柑橘系の餡やずんだの団子">
+      <img src="dango-4.jpg" alt="よもぎあんなど多彩な餡の団子">
+      <img src="dango-3.jpg" alt="こしあん団子とおはぎなどの和菓子">
+      <img src="dango-1.jpg" alt="団子と和菓子が色鮮やかに並ぶ売り場全景">
+    </div>
+    <div class="movie" style="margin-top:14px;">
+      <div><video src="dango-video-1.mp4" controls playsinline preload="metadata"></video><div class="cap">和菓子・団子の売り場紹介 1</div></div>
+      <div><video src="dango-video-2.mp4" controls playsinline preload="metadata"></video><div class="cap">和菓子・団子の売り場紹介 2</div></div>
+    </div>
+    <p class="note">写真・動画は商品と売り場の紹介です。写真内の価格は撮影当時のものです。現在の取扱商品・価格・加盟条件はお問い合わせください。</p>
+  </div>
+</section>
+
+<section>
+  <div class="sec-label">PARTNERS</div>
+  <h2>出店する方・加盟をお考えの方へ。</h2>
+  <p class="lead">主催者さまの出店依頼とは別に、出店者・加盟希望者さまのご相談も承ります。</p>
+  <div class="partners">
+    <div class="item"><strong>01 / 出店者の方</strong><h3>イベント・露店出店のご相談</h3><p>お正月・初詣、地域のお祭りや各種イベントへの出店をお考えの方は、お店の内容と希望時期をお知らせください。</p></div>
+    <div class="item"><strong>02 / 加盟をご希望の方</strong><h3>フランチャイズ加盟のご相談</h3><p>屋台・飲食出店のフランチャイズ加盟に関心をお持ちの方へ。ご希望の事業内容や地域を伺い、加盟条件などをご案内します。</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-label">FOOD WHOLESALE</div>
+  <h2>祭り商品仕入れは、こちらから</h2>
+  <p class="lead">お祭り・屋台・イベントで使う食肉や串、フランクなど。商品のご紹介・仕入れのご相談は、KBインターナショナルフードサービスへ。</p>
+  <div class="kb-link">
+    <a href="https://kbkikaku530.github.io/kb-company/" target="_blank" rel="noopener">KBインターナショナルフードサービス</a>
+    <p style="font-size:13px;margin-top:6px;">QRは、こちらからも</p>
+    <a href="https://kbkikaku530.github.io/kb-company/" target="_blank" rel="noopener"><img src="kb-food-service-qr.png" alt="KBインターナショナルフードサービス QRコード"></a>
+  </div>
+</section>
+
+<section>
+  <div class="sec-label">DISASTER VOLUNTEER</div>
+  <h2>災害ボランティア</h2>
+  <div class="vol">
+    <h3>静岡市清水区 無償炊き出しボランティア</h3>
+    <p>災害日：2022年9月24日</p>
+    <p>参加事業者：KBインターナショナルフードサービス／小西商店／焼き鳥銀の字</p>
+  </div>
+  <div class="vol">
+    <h3>能登半島地震 災害ボランティア</h3>
+    <p>災害日：2024年1月1日</p>
+    <p>参加事業者：KBインターナショナルフードサービス／焼き鳥銀の字／博斗丸（由比）</p>
+  </div>
+</section>
+
+<section>
+  <div class="sec-label">HOW TO START</div>
+  <h2>ご相談から出店まで。</h2>
+  <div class="steps">
+    <div class="step"><strong>01</strong><h3>開催内容をお知らせください</h3><p>開催日・会場・催しの種類・予定人数・希望するお店をご連絡ください。</p></div>
+    <div class="step"><strong>02</strong><h3>内容と条件をご相談</h3><p>出店規模、メニュー、会場設備や料金などを確認しながらご相談します。</p></div>
+    <div class="step"><strong>03</strong><h3>決定後、当日に向けて準備</h3><p>双方で内容を確認・合意したうえで、出店に向けて準備を進めます。</p></div>
+  </div>
+</section>
+
+<div class="contact">
+  <div class="sec-label">CONTACT JAPAN PLANNING</div>
+  <div class="big">次のお祭り、どんなお店を呼びますか。</div>
+  <p>出店依頼・露店出店・フランチャイズ加盟。ご希望の内容を添えて、お気軽にご相談ください。</p>
+  <p style="margin-top:10px;">電話でご相談<br><a class="telnum" href="tel:08069691973">080-6969-1973</a><br>担当：（ヒガシ）まで</p>
+  <a class="btn" href="mailto:kbkikaku530@gmail.com">メールで問い合わせる</a>
+</div>
+
+</div>
+<footer>ジャパンプラニング｜TEL 080-6969-1973（担当：ヒガシ）｜メール kbkikaku530@gmail.com</footer>
+</body>
+</html>

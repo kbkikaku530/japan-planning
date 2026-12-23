@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kbkikaku530.github.io/japan-planning/sitemap.xml
