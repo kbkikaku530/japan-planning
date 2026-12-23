@@ -31,8 +31,8 @@
   .movie .cap { font-size:13px; color:#5a4a3a; margin-top:4px; }
   .notice { background:#fff; border:2px solid #b3541e; border-radius:10px; padding:18px; }
   .notice .stop { color:#a41f1f; font-weight:bold; font-size:18px; }
-  table.info { width:100%; border-collapse:collapse; margin-top:10px; }
-  table.info th, table.info td { border:1px solid #e3d5c2; padding:8px 10px; font-size:14px; text-align:left; }
+  table.info { width:100%; border-collapse:collapse; margin-top:10px; table-layout:fixed; }
+  table.info th, table.info td { border:1px solid #e3d5c2; padding:8px 10px; font-size:14px; text-align:left; word-break:break-word; overflow-wrap:anywhere; }
   table.info th { background:#f7ecdc; width:110px; }
   .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; }
   .card { background:#fff; border:1px solid #eadfcd; border-radius:10px; overflow:hidden; }
@@ -110,7 +110,7 @@
       <tr><th>前後期間</th><td>2026年12月29日〜12月30日、2027年1月4日〜1月5日</td></tr>
       <tr><th>募集状況</th><td>募集一時停止中</td></tr>
     </table>
-    <p style="margin-top:12px;"><img src="miho-shrine-recruitment.png" alt="御穂神社 初詣出店募集の案内画像" style="max-width:420px;border-radius:8px;"></p>
+    <p style="margin-top:12px;"><img src="miho-shrine-recruitment.png" alt="御穂神社 初詣出店募集の案内画像" style="width:100%;max-width:420px;height:auto;border-radius:8px;"></p>
     <p style="margin-top:10px;">募集状況についてのお問い合わせは、担当ヒガシまでお願いいたします。<br>電話：<a href="tel:08069691973">080-6969-1973</a>（担当：ヒガシ）</p>
   </div>
 </section>
